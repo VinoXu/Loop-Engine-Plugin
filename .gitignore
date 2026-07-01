@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build output (published via npm prepublishOnly)
+dist/
+
+# Loop engine runtime artifacts
+.loop-engine/
+loop.llm.config.js
+loop.config.generated.js
+.env.loop.llm
+.env
+.env.*
+
+# Logs & OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# Local tooling (not part of the package)
+.tools/

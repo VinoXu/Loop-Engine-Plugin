@@ -1,0 +1,10 @@
+{
+  "name": "loop-cli-only-demo",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "node -e \"console.log('lint ok')\"",
+    "typecheck": "node -e \"console.log('typecheck ok')\"",
+    "test": "node -e \"console.log('test ok')\""
+  }
+}

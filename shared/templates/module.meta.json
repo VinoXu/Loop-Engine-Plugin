@@ -1,0 +1,9 @@
+{
+  "modules": [
+    {
+      "id": "example-module",
+      "paths": ["src/**"],
+      "prdRule": "loop-prd/example-module.json"
+    }
+  ]
+}

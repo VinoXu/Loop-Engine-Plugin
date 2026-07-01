@@ -1,0 +1,16 @@
+{
+  "moduleId": "example-module",
+  "rules": [
+    {
+      "id": "home-title",
+      "type": "e2e",
+      "assert": "首页标题可见"
+    },
+    {
+      "id": "health-api",
+      "type": "openapi",
+      "path": "/api/health",
+      "method": "GET"
+    }
+  ]
+}
